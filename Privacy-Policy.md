@@ -14,7 +14,7 @@ This page informs you of my policies regarding the collection, use, and disclosu
 
 The Service does ****NOT**** collect or use ****ANY**** information in accordance with this policy.
 
-It collects absolutely zero data at all of any kind.
+It collects absolutely zero data at all of any kind whatsoever.
 
 This includes but is not limited to:
  - Personal Data
