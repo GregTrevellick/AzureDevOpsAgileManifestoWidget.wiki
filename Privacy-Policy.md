@@ -1,6 +1,6 @@
-### Privacy Policy
+# Privacy Policy
 
-#### Effective date: June 08, 2019
+### Effective date: June 08, 2019
 
 ## TLDR 
 This extension does not collect ANY data about you or your organisation. Period. End of. I have neither the time or inclination to collect such data. You're utterly safe.
@@ -19,12 +19,12 @@ This includes but is not limited to:
 - Tracking data 
 - Usage data
 
-### Microsoft Privacy Policy 
+## Microsoft Privacy Policy 
 Of course, as Microsoft host all extensions for their tooling, the Microsoft privacy policy additionally applies to their website but does not in anyway negate or dilute the privacy policy of the Service (my widget in other words).
 
-### Changes To This Privacy Policy
+## Changes To This Privacy Policy
 Whilst in theory I could update my Privacy Policy from time to time, I won't. 
  
-### Contact Me
+## Contact Me
 If you have any questions about this Privacy Policy, please contact me by visiting this page and raising an issue: https://github.com/GregTrevellick/AzureDevOpsAgileManifestoWidget/issues
 
