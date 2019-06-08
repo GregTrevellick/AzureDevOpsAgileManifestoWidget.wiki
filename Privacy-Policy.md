@@ -1,6 +1,11 @@
 ### Privacy Policy
 
-Effective date: June 08, 2019
+#### Effective date: June 08, 2019
+
+## TLDR 
+This extension does not collect ANY data about you or your organisation. Period. End of. I have neither the time or inclination to collect such data. You're utterly safe.
+
+## Legal
 
 The Agile Manifesto Widget ("I", "Me" or "My") operates from https://marketplace.visualstudio.com/items?itemName=GregTrevellick.AgileManifestoDashboardWidget website (hereinafter referred to as the "Service").
 
