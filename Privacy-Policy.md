@@ -2,25 +2,24 @@
 
 Effective date: June 08, 2019
 
-My Agile Manifesto Widget ("I", "Me" or "My") operates from https://marketplace.visualstudio.com/items?itemName=GregTrevellick.AgileManifestoDashboardWidget website (hereinafter referred to as the "Service").
+The Agile Manifesto Widget ("I", "Me" or "My") operates from https://marketplace.visualstudio.com/items?itemName=GregTrevellick.AgileManifestoDashboardWidget website (hereinafter referred to as the "Service").
 
-This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use my Service. My Privacy Policy for Agile Manifesto Widget is created with the help of the PrivacyPolicies.com Privacy Policy Generator.
+This page informs you of my policies regarding the collection, use, and disclosure of personal data when you use my Service. My Privacy Policy for the Agile Manifesto Widget is created with the help of the PrivacyPolicies.com Privacy Policy Generator.
 
-I do NOT collect or use of information in accordance with this policy.
+I do NOT collect or use any information in accordance with this policy.
 
-Personal Data
-Cookies
-Tracking
-Usage data
+This includes but is not limited to:
+ - Personal Data
+ - Cookie data 
+- Tracking data 
+- Usage data
 
+### Microsoft privacy policy 
+Of course, as Microsoft host all extensions for their tooling, the Microsoft privacy policy additionally applies to their website but does not in anyway negate or dilute the privacy policy of the Service (my widget in other words).
 
-
-
-Changes To This Privacy Policy
-Whilst in theory I could update my Privacy Policy from time to time, I won't.
+### Changes To This Privacy Policy
+Whilst in theory I could update my Privacy Policy from time to time, I won't. 
  
 ### Contact Me
-If you have any questions about this Privacy Policy, please contact me:
-
-By visiting this page on our website: https://github.com/GregTrevellick/AzureDevOpsAgileManifestoWidget/issues
+If you have any questions about this Privacy Policy, please contact me by visiting this page and raising an issue: https://github.com/GregTrevellick/AzureDevOpsAgileManifestoWidget/issues
 
