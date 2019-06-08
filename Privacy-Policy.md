@@ -12,7 +12,9 @@ The Agile Manifesto Widget ("I", "Me" or "My") operates from https://marketplace
 
 This page informs you of my policies regarding the collection, use, and disclosure of personal data when you use my Service. My Privacy Policy for the Agile Manifesto Widget is created with the help of the PrivacyPolicies.com Privacy Policy Generator.
 
-The Service does NOT collect or use any information in accordance with this policy.
+The Service does ****NOT**** collect or use ****ANY**** information in accordance with this policy.
+
+It collects absolutely zero data at all of any kind.
 
 This includes but is not limited to:
  - Personal Data
