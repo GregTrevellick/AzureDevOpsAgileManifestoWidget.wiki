@@ -23,7 +23,7 @@ This includes but is not limited to:
 - Usage data
 
 ## Microsoft Privacy Policy 
-Of course, as Microsoft host all extensions for their tooling, the Microsoft privacy policy additionally applies to their website but does not in anyway negate or dilute the privacy policy of the Service (my widget in other words).
+Of course, as Microsoft host all extensions for their tooling, the [Microsoft privacy policy](https://privacy.microsoft.com/en-gb/privacystatement) additionally applies to their website but does not in anyway negate or dilute the privacy policy of the Service (my widget in other words). Please note that the [link](https://privacy.microsoft.com/en-gb/privacystatement) above is for Microsoft's general privacy policy and is not specific to the Visual Studio Marketplace.
 
 ## Changes To This Privacy Policy
 Whilst in theory I could update my Privacy Policy from time to time, I won't. 
