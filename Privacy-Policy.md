@@ -1,1 +1,1 @@
-My privacy policy for 
+https://www.privacypolicies.com/privacy/view/c735e3d7ac76db69d545ab8b85b0022a
