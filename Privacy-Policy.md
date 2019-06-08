@@ -14,7 +14,7 @@ This includes but is not limited to:
 - Tracking data 
 - Usage data
 
-### Microsoft privacy policy 
+### Microsoft Privacy Policy 
 Of course, as Microsoft host all extensions for their tooling, the Microsoft privacy policy additionally applies to their website but does not in anyway negate or dilute the privacy policy of the Service (my widget in other words).
 
 ### Changes To This Privacy Policy
