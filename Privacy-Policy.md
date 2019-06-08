@@ -1,6 +1,7 @@
 # Privacy Policy
 
-### Effective date: June 08, 2019
+## Effective date
+June 08, 2019
 
 ## TLDR 
 This extension does not collect ANY data about you or your organisation. Period. End of. I have neither the time or inclination to collect such data. You're utterly safe.
