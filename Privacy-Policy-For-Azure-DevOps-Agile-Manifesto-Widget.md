@@ -3,7 +3,7 @@ This extension does not collect ANY data about you or your organisation. Period.
 
 # Legal
 
-The Agile Manifesto Widget (hereinafter referred to as the "Widget") operates from https://marketplace.visualstudio.com/items?itemName=GregTrevellick.AgileManifestoDashboardWidget website (hereinafter referred to as the "Service").
+The Agile Manifesto Widget (hereinafter referred to as the "Widget") operates from the [Azure DevOps Marketplace](https://marketplace.visualstudio.com/items?itemName=GregTrevellick.AgileManifestoDashboardWidget) website (hereinafter referred to as the "Service").
 
 This page informs you of my policies regarding the collection, use, and disclosure of personal data when you use my Widget.
 
