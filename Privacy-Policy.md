@@ -1,6 +1,4 @@
-# Privacy Policy
-
-## Effective Date
+# Effective Date
 June 08, 2019
 
 ## TLDR 
